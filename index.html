@@ -20,6 +20,57 @@
             </div>
         </div>
     </header>
+
+    <main class="conteneur grille-principale">
+        <article class="carte-zone-recette">
+            <h2 class="carte-zone-recette__titre">Pâtes crémeuses au citron</h2>
+            <p class="carte-zone-recette__avis">
+                Laissez votre avis sur cette recette grâce au formulaire ci-contre.
+            </p>
+            <section class="zone-recette">
+                <h3 class="zone-recette__titre">Ingrédients</h3>
+                <ul class="zone-recette__liste">
+                    <li class="zone-recette__item">Pâtes</li>
+                    <li class="zone-recette__item">Crème</li>
+                    <li class="zone-recette__item">Citron</li>
+                    <li class="zone-recette__item">Parmesan</li>
+                </ul>
+
+                <h3 class="zone-recette__titre zone-recette__titre--preparation">Préparation</h3>
+                <ol class="zone-recette__liste zone-recette__liste--preparation">
+                    <li class="zone-recette__item zone-recette__item--preparation">Cuire les pâtes.</li>
+                    <li class="zone-recette__item zone-recette__item--preparation">Mélanger la crème et le citron.</li>
+                    <li class="zone-recette__item zone-recette__item--preparation">Ajouter le parmesan.</li>
+                </ol>
+            </section>
+        </article>
+
+        <section class="formulaire-publier" aria-label="Formulaire des commentaires">
+            <form action="" class="formulaire-publier__form" id="formulaire-des-commentaires" novalidate>
+                <h2 class="formulaire-publier__titre">Laisser un commentaire</h2>
+
+                <label class="formulaire-publier__label" for="nom">Votre nom</label>
+                <input class="formulaire-publier__champ formulaire-publier__champ--nom" type="text" name="nom" id="nom"
+                    placeholder="Ex : Léa" aria-describedby="erreurNom">
+                <p class="formulaire-publier__aide" id="erreurNom">Minimum 2 caractères</p>
+
+                <label class="formulaire-publier__label formulaire-publier__label--commentaire" for="commentaire">Votre
+                    commentaire</label>
+                <textarea class="formulaire-publier__champ formulaire-publier__champ--textarea" name="commentaire"
+                    id="commentaire" placeholder="Votre avis sur la recette..." rows="5"
+                    aria-describedby="erreurCommentaire"></textarea>
+                <p class="formulaire-publier__aide" id="erreurCommentaire">Minimum 10 caractères</p>
+
+                <button class="formulaire-publier__submit" type="submit">Publier</button>
+                <p class="formulaire-publier__erreur" id="erreurFormulaire" role="alert" hidden></p>
+            </form>
+
+            <section class="section-commentaire">
+                <h2 class="section-commentaire__titre">Commentaires</h2>
+                <div class="section-commentaire__liste"></div>
+            </section>
+        </section>
+    </main>
 </body>
 
 </html>
