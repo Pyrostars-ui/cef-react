@@ -1,0 +1,286 @@
+:root {
+    --fond-page: #f6f7fb;
+    --fond-carte: #ffffff;
+    --fond-recette: #fafafa;
+    --fond-erreur: #fee2e2;
+    --bordure: #e5e7eb;
+    --texte-principal: #111827;
+    --texte-secondaire: #6b7280;
+    --bleu-publier: #2563eb;
+    --danger-texte: #dc2626;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 14px;
+    background-color: var(--fond-page);
+    color: var(--texte-principal);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.conteneur {
+    width: 100%;
+    max-width: 1050px;
+    margin-inline: auto;
+    padding-inline: 16px;
+}
+
+.entete {
+    background-color: var(--fond-page);
+    border-bottom: 1px solid var(--bordure);
+    padding-block: 12px;
+}
+
+.entete__contenu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.entete__logo-emoji {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.entete__nom-site {
+    display: flex;
+    flex-direction: column;
+}
+
+.entete__titre {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0;
+    color: var(--texte-principal);
+}
+
+.entete__avis {
+    font-size: 14px;
+    margin: 0;
+    color: var(--texte-secondaire);
+}
+
+.grille-principale {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 20px;
+    padding-block: 20px;
+    align-items: stretch;
+}
+
+.carte-zone-recette {
+    background-color: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 16px;
+    padding: 16px;
+}
+
+.carte-zone-recette__titre {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.carte-zone-recette__avis {
+    margin-top: 0;
+    margin-bottom: 16px;
+    color: var(--texte-secondaire);
+}
+
+.zone-recette {
+    background-color: var(--fond-recette);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    padding: 14px;
+}
+
+.zone-recette__titre {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.zone-recette__titre--preparation {
+    margin-top: 20px;
+}
+
+.zone-recette__liste {
+    margin: 0;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.formulaire-publier {
+    background-color: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.formulaire-publier__titre {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.formulaire-publier__form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formulaire-publier__label {
+    color: var(--texte-principal);
+    font-weight: 700;
+}
+
+.formulaire-publier__champ {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--texte-principal);
+    background-color: var(--fond-carte);
+}
+
+.formulaire-publier__aide {
+    margin: 0 0 4px;
+    font-size: 12px;
+    color: var(--texte-secondaire);
+}
+
+.formulaire-publier__aide:hover {
+    cursor: help;
+}
+
+.formulaire-publier__champ--textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.formulaire-publier__submit {
+    background-color: var(--bleu-publier);
+    border: 1px solid var(--bleu-publier);
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    padding: 10px 14px;
+    margin-top: 4px;
+}
+
+.formulaire-publier__submit:hover {
+    filter: brightness(0.92);
+    cursor: pointer;
+}
+
+.formulaire-publier__erreur {
+    margin: 4px 0 0;
+    padding: 10px 12px;
+    color: var(--danger-texte);
+    background-color: var(--fond-erreur);
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.section-commentaire {
+    margin-top: 20px;
+}
+
+.section-commentaire__titre {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.section-commentaire__liste {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.carte-commentaire {
+    background-color: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-start;
+}
+
+.carte-commentaire__auteur {
+    margin: 0;
+    font-weight: 700;
+    color: var(--texte-principal);
+}
+
+.carte-commentaire__texte {
+    margin: 0;
+    color: var(--texte-principal);
+}
+
+.carte-commentaire__supprimer {
+    padding: 6px 10px;
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+    background-color: var(--fond-carte);
+    color: var(--danger-texte);
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.carte-commentaire__supprimer:hover {
+    background-color: var(--fond-erreur);
+}
+
+.pied-page {
+    padding-block: 16px;
+    text-align: center;
+}
+
+.pied-page__texte {
+    margin: 0;
+    font-size: 12px;
+    color: var(--texte-secondaire);
+}
+
+@media (max-width: 900px) {
+    .grille-principale {
+        grid-template-columns: 1fr;
+    }
+}
